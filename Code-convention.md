@@ -27,6 +27,7 @@ Classes should always use PascalCasing
 ## Variable naming:
 
 Public variables should always use PascalCasing
+
 Private variables should always use underscore + camelCasing
 
 ## Relative naming:
@@ -58,7 +59,9 @@ public class Player
 local variables should use pascalCase.
 
 Prefer to use the attribute `[SerializeField]` instead of making a variable public.
-If a variable is only read prefer to make the variable { get; private set; }
+
+If a variable is only read prefer to make the variable `{ get; private set; }`
+
 If a variable is only initialized once and only read prefer to  add the `readonly` keyword
 
 ## Iterations:
