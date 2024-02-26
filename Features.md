@@ -1,19 +1,17 @@
-# Here you can find features per team member
+# Developers
 
-## Developers
+## Daniel Nijkamp
 
-[Daniel Nijkamp](test)
+## Joao Jubitana
 
-[Joao Jubitana](test)
+## Jordan Ross
 
-[Jordan Ross](test)
+# Artists
 
-## Artists
+## Ayman Bouazza
 
-[Ayman Bouazza](test)
+## Joyce Aker
 
-[Joyce Aker](test)
+## Eliza van Bokhoven
 
-[Eliza van Bokhoven](test)
-
-[Falko Vaillinga](test)
+## Falko Vaillinga
