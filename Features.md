@@ -1,6 +1,6 @@
 # Here you can find features per team member
 
-## Developers:
+## Developers
 
 [Daniel Nijkamp](test)
 
@@ -8,7 +8,7 @@
 
 [Jordan Ross](test)
 
-## Artists:
+## Artists
 
 [Ayman Bouazza](test)
 
