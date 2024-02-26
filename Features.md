@@ -3,10 +3,17 @@
 ## Developers:
 
 [Daniel Nijkamp](test)
+
 [Joao Jubitana](test)
+
 [Jordan Ross](test)
 
 ## Artists:
 
-[Daniel Nijkamp](test)
-[Daniel Nijkamp](test)
+[Ayman Bouazza](test)
+
+[Joyce Aker](test)
+
+[Eliza van Bokhoven](test)
+
+[Falko Vaillinga](test)
