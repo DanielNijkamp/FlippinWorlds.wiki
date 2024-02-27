@@ -1,9 +1,13 @@
 # Ad system
+This feature will handle all in game ads using the "Unity Legacy Advertisement" package.<br>
+In this document you can find:
+- [How does it work?](#HowDoesItWork)<br>
+- [Additional Documents](#AdditionalDocuments)
+<br>
 ## Developers
 Joao Jubitana
 
-## What does it do?
-This feature will handle all in game ads using the "Unity Legacy Advertisement" package.<br>
+<a name = "HowDoesItWork"></a>
 ## How does it work?
 The feature consists of 3 scripts: 
 <br>
@@ -20,6 +24,7 @@ The rewared ad handler is will handle all the calls necessary for a unskippable 
 <br>
 This Interstitial Ad Handler will handles all the calls necessary for a skippable ad to play. These can be used for random ads like after a game or to stall in order for the game to load.
 <br>
+<a name = "AdditionalDocuments"></a>
 ## Additional Documents
 ### UML
 ![UML Diagram](https://cdn.discordapp.com/attachments/1077558738430459984/1211979233035943977/UML_Ad_system_2.png?ex=65f02a9e&is=65ddb59e&hm=4a677d20e2d1182626d5e6cef43c8614448b7225f86831fad08b8003132358d8&)
