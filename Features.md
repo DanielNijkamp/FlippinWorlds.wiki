@@ -1,17 +1,6 @@
 # Developers
 
-## Daniel Nijkamp
-
-## Joao Jubitana
-
-## Jordan Ross
+## Ads system by Joao Jubitana
 
 # Artists
 
-## Ayman Bouazza
-
-## Joyce Aker
-
-## Eliza van Bokhoven
-
-## Falko Vaillinga
