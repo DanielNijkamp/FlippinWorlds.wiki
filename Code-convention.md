@@ -14,8 +14,8 @@ These points should be used either in small code parts or the development of ent
  <li><strong>Pillars of OOP:</strong> abstraction, encapsulation, inheritance, and polymorphism</li>
  <li><strong>Design patterns:</strong> These agiant can provide elegant solutions where the issues seen in your context allign with the reasoning of using a certain pattern</li>
  <li><strong>Decoupling:</strong> Make sure your code is not super hard-coded and coupled. use common decoupling practices to avoid this.</li>
- <li> <strong>Ternary operator:</strong> Use this when you need `do this or else` logic with a single condition.
-Think then code: Try to think about how you will structure your code and visualize. then you will only need to code a small amount of time.</li>
+ <li><strong>Ternary operator:</strong> Use this when you need `do this or else` logic with a single condition. </li>
+<li><strong>Think then code:</strong> Try to think about how you will structure your code and visualize. then you will only need to code a small amount of time.</li>
 </ul>
 
 
