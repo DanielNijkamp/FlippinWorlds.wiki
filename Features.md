@@ -3,7 +3,6 @@ This feature will handle all in game ads using the "Unity Legacy Advertisement" 
 In this document you can find:
 - [How does it work?](#HowDoesItWork)<br>
 - [Additional Documents](#AdditionalDocuments)
-<br>
 ## Developers
 Joao Jubitana
 
