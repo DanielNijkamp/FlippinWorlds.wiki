@@ -36,4 +36,5 @@ Here you can see what the idea is behind the scripts. The handler scripts contai
 [![Test footage](https://github.com/DanielNijkamp/FlippinWorlds/assets/70643013/2272b50a-824c-4f87-a3e7-d1a2a8d4b568)](https://youtube.com/shorts/TcPQF37cfn4?feature=share)
 
 </details>
+
 # Artists
