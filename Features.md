@@ -1,7 +1,9 @@
 # Developers
 <details open>
-<summary> Ads system by Joao Jubitana</summary>
+<summary> Ads system</summary>
+<br>
 
+This feature will handle all in game ads using the "Unity Legacy Advertisement" package.<br
 - [How does it work?](#HowDoesItWork)<br>
 - [Additional Documents](#AdditionalDocuments)
 ## Developers
