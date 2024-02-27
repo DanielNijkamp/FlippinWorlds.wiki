@@ -1,6 +1,23 @@
-# Developers
+# Ad system
+## Developers
+Joao Jubitana
 
-## Ads system by Joao Jubitana
+## What does it do?
+This feature will handle all in game ads using the "Unity Legacy Advertisement" package.<br>
+## How does it work?
+The feature consists of 3 scripts: 
+<br>
+### Ad Manager <br>
+![Ad manager component](https://cdn.discordapp.com/attachments/1077558738430459984/1211969165578080347/image.png?ex=65f0213e&is=65ddac3e&hm=34f2db5ac133ffcbd73752da00367f328a65b0f9d9d95596975d4769a1770b99&)
+<br>
+Ad manager will be the main script to use for this feature. It can be used to call functions that will either play a skippable or unskippable ad on command. 
+### Rewarded Ad Handler <br>
+![RewaredAdHandler](https://cdn.discordapp.com/attachments/1077558738430459984/1211968490878013471/image.png?ex=65f0209d&is=65ddab9d&hm=4fec795a111d3444d3eb34c446fdcc12fee77e5922cecded986337c213b27e68&)
+<br>
+The rewared ad handler is will handle all the calls necessary for a unskippable ad to play and reward the player.
+### Interstitial Ad Handler <br>
+![InterstitialAdHandler](https://cdn.discordapp.com/attachments/1077558738430459984/1211968759959650334/image.png?ex=65f020dd&is=65ddabdd&hm=81759db16d5742435bc1d3d38a1b407cacf5686d9f57b99911a41d06ffc4dce1&)
+<br>
+This Interstitial Ad Handler will handles all the calls necessary for a skippable ad to play. These can be used for random ads like after a game or to stall in order for the game to load.
 
-# Artists
 
