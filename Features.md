@@ -19,5 +19,11 @@ The rewared ad handler is will handle all the calls necessary for a unskippable 
 ![InterstitialAdHandler](https://cdn.discordapp.com/attachments/1077558738430459984/1211968759959650334/image.png?ex=65f020dd&is=65ddabdd&hm=81759db16d5742435bc1d3d38a1b407cacf5686d9f57b99911a41d06ffc4dce1&)
 <br>
 This Interstitial Ad Handler will handles all the calls necessary for a skippable ad to play. These can be used for random ads like after a game or to stall in order for the game to load.
+<br>
+## Additional Documents
+### UML
+![UML Diagram](https://cdn.discordapp.com/attachments/1077558738430459984/1211979233035943977/UML_Ad_system_2.png?ex=65f02a9e&is=65ddb59e&hm=4a677d20e2d1182626d5e6cef43c8614448b7225f86831fad08b8003132358d8&)
+<br>
+Here you can see what the idea is behind the scripts. The handler scripts contain all the functionality of the ads and the manager script will act as main point to call a ad of the chosen type.
 
 
