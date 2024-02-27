@@ -30,6 +30,5 @@ This Interstitial Ad Handler will handles all the calls necessary for a skippabl
 <br>
 Here you can see what the idea is behind the scripts. The handler scripts contain all the functionality of the ads and the manager script will act as main point to call a ad of the chosen type.
 ### Video
-(needs to be implemented)
-[![Test footage](https://github.com/DanielNijkamp/FlippinWorlds/assets/70643013/2272b50a-824c-4f87-a3e7-d1a2a8d4b568)]
+[![Test footage](https://github.com/DanielNijkamp/FlippinWorlds/assets/70643013/2272b50a-824c-4f87-a3e7-d1a2a8d4b568)](https://youtube.com/shorts/TcPQF37cfn4?feature=share)
 
