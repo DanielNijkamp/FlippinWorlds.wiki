@@ -1,12 +1,12 @@
-# Developers
-<details open>
+## Developers
+<details>
 <summary> Ads system</summary>
 <br>
 
-This feature will handle all in game ads using the "Unity Legacy Advertisement" package.<br
-- [How does it work?](#HowDoesItWork)<br>
+This feature will handle all in game ads using the "Unity Legacy Advertisement" package.
+- [How does it work?](#HowDoesItWork)
 - [Additional Documents](#AdditionalDocuments)
-## Developers
+
 Joao Jubitana
 
 <a name = "HowDoesItWork"></a>
