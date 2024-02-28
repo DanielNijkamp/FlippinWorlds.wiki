@@ -1,13 +1,12 @@
 ## Developers
 <details>
-<summary> Ads system</summary>
-<br>
+<summary> Ads system by Joao Jubitana</summary>
+
 
 This feature will handle all in game ads using the "Unity Legacy Advertisement" package.
 - [How does it work?](#HowDoesItWork)
 - [Additional Documents](#AdditionalDocuments)
 
-Joao Jubitana
 
 <a name = "HowDoesItWork"></a>
 ## How does it work?
@@ -36,5 +35,12 @@ Here you can see what the idea is behind the scripts. The handler scripts contai
 [![Test footage](https://github.com/DanielNijkamp/FlippinWorlds/assets/70643013/2272b50a-824c-4f87-a3e7-d1a2a8d4b568)](https://youtube.com/shorts/TcPQF37cfn4?feature=share)
 
 </details>
+
+<details>
+<summary>Random generation by Daniel Nijkamp</summary>
+
+
+
+
 
 # Artists
