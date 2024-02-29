@@ -68,8 +68,7 @@ this script will handle all the bouncy objects in the game, this way it feels mo
 <br>
 Here you can see what the idea is behind the scripts. The handler scripts contain all the functionality of the ads and the manager script will act as main point to call a ad of the chosen type.
 ### Video
-[![Test footage]!
-[Test footage](https://cdn.discordapp.com/attachments/1055106111948214314/1212755129749733466/test_screenshot.png?ex=65f2fd3a&is=65e0883a&hm=8e1a31c438da8cc53aeb5bef626675a481367fdd8f6c700da354d10d6c655a9c&)](https://www.youtube.com/watch?v=M-nqeP_i4vg)
+[![Test footage]![Test footage](https://cdn.discordapp.com/attachments/1055106111948214314/1212755129749733466/test_screenshot.png?ex=65f2fd3a&is=65e0883a&hm=8e1a31c438da8cc53aeb5bef626675a481367fdd8f6c700da354d10d6c655a9c&)](https://www.youtube.com/watch?v=M-nqeP_i4vg)
 </details>
 
 # Artists
