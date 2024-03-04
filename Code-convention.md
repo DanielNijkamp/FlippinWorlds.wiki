@@ -49,7 +49,7 @@ public class Player
 ```cs
 public class Player
 {
-    private float health;
+    private float _health;
 }
 ```
 
