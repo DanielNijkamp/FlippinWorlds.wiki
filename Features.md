@@ -71,4 +71,43 @@ Here you can see what the idea is behind the scripts. The handler scripts contai
 [![Test footage]![Test footage](https://cdn.discordapp.com/attachments/1055106111948214314/1212755129749733466/test_screenshot.png?ex=65f2fd3a&is=65e0883a&hm=8e1a31c438da8cc53aeb5bef626675a481367fdd8f6c700da354d10d6c655a9c&)](https://www.youtube.com/watch?v=M-nqeP_i4vg)
 </details>
 
+<details>
+<summary>Score system by Joao</summary>
+This feature manages the player score durring the session.<br>
+
+- [How does it work?](#HowDoesItWorkScoreSystem)
+- [Highscore system](#HighscoreScoreSystem)
+- [UML](#UmlScoreSystem)
+- [Test footage](#TestFootageScoreSystem)
+<a name = "HowDoesItWorkScoreSystem"></a>
+## How does it work?
+This feature will handlemanage the score for the player durring the game and after the game. 
+<br>
+<a name = "HighscoreScoreSystem"></a>
+## Highscore System
+The highscore system script is the main class that is used to track and update the score of the player durring their play session and add credits acording to the player's score. it only requires a scriptable object van het Obstacle Value Script.
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1206589667026141204/1214488802223984660/image.png?ex=65f94bd6&is=65e6d6d6&hm=52485239c27c2f3d67708a053f74703c9bb1398df739d336ecd6f1d5668f42a0&" alt="Highscore System Component">
+<a name = "ScoreSystem"></a>
+## Score system
+The scrore system is a part  of the highscore system script. The way the player score is calculated is by using a score multiplier which is a variable that can be changed durring gameplay. it starts at 1 but can increase when powerups are used.
+
+<a name = "UmlScoreSystem"></a>
+### UML
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/1206589667026141204/1214494668004266004/image.png?ex=65f9514d&is=65e6dc4d&hm=8dcfac2be7aafc4d0b04742c76b4ceb6d61a2f8558e9458029d5b448daf8065c&" alt="UML">
+</p>
+<br>
+Here you can see what the idea is behind the scripts. there is a interface that you can see as a base for the Highscore script. we also have the scriptable object of ObstacleValues and all the values of the objects in the machine. and obstacle types which will be used later on to identify the objects the player interacted with in order to give the propper amount of points.
+
+<a name = "TestFootageScoreSystem"></a>
+### Test Footage
+<p align="center">
+  <a href="https://youtube.com/shorts/9yzuskHzrl4">
+    <img src="https://cdn.discordapp.com/attachments/1206589667026141204/1214499516644859944/image.png?ex=65f955d1&is=65e6e0d1&hm=c99f321e03800bfbce327a5e10af3e453c625f97f5c6f5d42e76d100befc4256&" alt="Test footage">
+  </a>
+</p>
+
+</details>
 # Artists
